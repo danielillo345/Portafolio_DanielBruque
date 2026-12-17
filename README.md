@@ -1,5 +1,4 @@
-# Portafolio_DanielBruque
-[Daniel Bruque — Portfolio (vista previa).html](https://github.com/user-attachments/files/36496704/Daniel.Bruque.Portfolio.vista.previa.html)
+
 <!doctype html>
 <html lang="es">
 <head>
